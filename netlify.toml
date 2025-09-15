@@ -1,0 +1,9 @@
+[build]
+  command = "hugo"
+  publish = "public"
+
+[build.environment]
+  # Specify the Hugo version. You can find your version by running "hugo version"
+  # Or just use a recent, stable version like this one.
+  HUGO_VERSION = "0.128.2"
+  HUGO_ENABLE_GIT_INFO = "true"
