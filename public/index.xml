@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Aesthetica: Premier Dental &amp; Skin Care in Punawale on My New Hugo Site</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content in Aesthetica: Premier Dental &amp; Skin Care in Punawale on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Our Services</title>
+      <link>http://localhost:1313/services/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/services/</guid>
+      <description>&lt;h2 id=&#34;dental-services&#34;&gt;Dental Services&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Root Canal Treatment&lt;/li&gt;&#xA;&lt;li&gt;Professional Teeth Whitening&lt;/li&gt;&#xA;&lt;li&gt;Dental Implants&lt;/li&gt;&#xA;&lt;li&gt;Smile Makeovers&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;skin-care-treatments&#34;&gt;Skin Care Treatments&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Advanced Acne Treatment&lt;/li&gt;&#xA;&lt;li&gt;Laser Hair Removal&lt;/li&gt;&#xA;&lt;li&gt;Chemical Peels&lt;/li&gt;&#xA;&lt;li&gt;Anti-Aging Solutions&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>
